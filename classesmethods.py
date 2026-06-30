@@ -1,6 +1,7 @@
 class Student:
     def __init__(self, name, matric_no, department):
         
+        self.name = name
         self.matric_no = matric_no
         self.department = department
 
@@ -15,6 +16,6 @@ class Student:
 student1 = Student("Bimbo", "MEE/2023/640", "Mechanical Engineering")
 student2 = Student("Ama", "MCT/2025/003", "Mechatronics Engineering")
 
-print(student1.name)
+student1.study()
 
 student2.go_to_class()
