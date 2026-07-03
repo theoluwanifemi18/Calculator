@@ -17,8 +17,12 @@ def multiply(a,b):
         
     
 while True:
-    first_number = int(input("Enter first number "))
-    second_number = int(input("Enter second number "))
+    try:
+        first_number = int(input("Enter first number "))
+        second_number = int(input("Enter second number "))
+    except ValueError:
+        print("Omo you no get am clear")
+        continue
 
     operation = input("Enter operation ")
     
@@ -31,7 +35,7 @@ while True:
         print(result)
 
     elif operation == '/':
-        result = divide
+        result = divide(first_number, second_number)
         print(result)
     
     elif operation == '*':
