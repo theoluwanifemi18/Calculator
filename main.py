@@ -36,5 +36,3 @@ while True:
 
 
 
-import datetime
-print(datetime.datetime.now())
